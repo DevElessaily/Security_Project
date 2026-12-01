@@ -1,0 +1,12 @@
+# Runtime dependencies for the CS401 secure audio project
+numpy>=1.24
+sounddevice>=0.4.6
+
+# Optional: only used by Tests/Verify.py to compare the manual AES/DES
+# implementations against a reference library.
+pycryptodome>=3.18
+
+# tkinter ships with the python.org Windows/macOS installers.
+# On some Linux distributions install it separately:
+#   Ubuntu/Debian: sudo apt install python3-tk
+#   Fedora:        sudo dnf install python3-tk

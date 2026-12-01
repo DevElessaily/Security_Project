@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.wav
+received*.wav
+
+
+# Course-provided material (not part of the submitted project)
+Course Project Description, PPP, Documentation and Rubric-20261130/
+
+# Local test output
+*.log
+.vs/
+
